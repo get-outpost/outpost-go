@@ -4,7 +4,7 @@ Go protocol types and an authenticated HTTP/WebSocket client for Outpost agent
 adapters and applications. Requires Go 1.27. MIT licensed.
 
 ```sh
-go get github.com/get-outpost/outpost-go@v0.1.0
+go get github.com/get-outpost/outpost-go@v0.2.0
 ```
 
 ## Packages
@@ -17,8 +17,9 @@ go get github.com/get-outpost/outpost-go@v0.1.0
 
 Outpost owns the provider vocabulary. Canonical providers are `ProviderClaude`
 (`claude`), `ProviderCodex` (`codex`), `ProviderPi` (`pi`), `ProviderOMP`
-(`omp`), and `ProviderOpenCode` (`opencode`). Adapters map their own names to
-these. Unknown providers pass through unchanged.
+(`omp`), `ProviderOpenCode` (`opencode`), `ProviderHermes` (`hermes`), and
+`ProviderAntigravity` (`antigravity`). Adapters map their own names to these.
+Unknown providers pass through unchanged.
 
 ## Publish and consume
 

@@ -10,7 +10,8 @@ import (
 func TestProjectionPayloadsRemainLenient(t *testing.T) {
 	for _, kind := range []string{
 		outpost.SessionStarted, outpost.SessionUpdated, outpost.SessionEnded,
-		outpost.SessionDeleted, outpost.ApprovalRequested, outpost.ApprovalResolved,
+		outpost.SessionDeleted, outpost.SessionAttached, outpost.SessionDetached,
+		outpost.ApprovalRequested, outpost.ApprovalResolved,
 		outpost.ToolCalled, outpost.ToolCompleted, outpost.MessageCreated,
 		outpost.NotificationCreated, "custom.future", "command.future",
 	} {

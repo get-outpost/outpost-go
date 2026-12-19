@@ -15,6 +15,8 @@ type Session struct {
 	AccountID        string            `json:"account_id"`
 	ID               string            `json:"id"`
 	OwnerDeviceID    string            `json:"owner_device_id"`
+	DeliveryDeviceID string            `json:"delivery_device_id,omitempty"`
+	Deliverable      bool              `json:"deliverable"`
 	Provider         string            `json:"provider"`
 	CWD              string            `json:"cwd"`
 	Worktree         string            `json:"worktree"`

@@ -48,7 +48,7 @@ func TestEnvelopeValidate(t *testing.T) {
 }
 
 func TestSessionIDRequired(t *testing.T) {
-	for _, kind := range []string{outpost.SessionStarted, outpost.SessionUpdated, outpost.SessionEnded, outpost.SessionDeleted, outpost.ApprovalRequested, outpost.ApprovalResolved, "session.future", outpost.CommandApprove, outpost.CommandMessage, outpost.CommandInterrupt, "command.future"} {
+	for _, kind := range []string{outpost.SessionStarted, outpost.SessionUpdated, outpost.SessionEnded, outpost.SessionDeleted, outpost.SessionAttached, outpost.SessionDetached, outpost.ApprovalRequested, outpost.ApprovalResolved, "session.future", outpost.CommandApprove, outpost.CommandMessage, outpost.CommandInterrupt, "command.future"} {
 		if err := (outpost.Envelope{Type: kind}).Validate(); err == nil {
 			t.Fatalf("%s accepted without a session_id", kind)
 		}

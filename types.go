@@ -11,6 +11,10 @@ const (
 	SessionEnded = "session.ended"
 	// SessionDeleted tombstones a session.
 	SessionDeleted = "session.deleted"
+	// SessionAttached assigns the publishing device as the session's delivery adapter.
+	SessionAttached = "session.attached"
+	// SessionDetached releases the session's delivery adapter if held by the publisher.
+	SessionDetached = "session.detached"
 	// ApprovalRequested announces an actionable approval request.
 	ApprovalRequested = "approval.requested"
 	// ApprovalResolved records an approval decision or expiration.
@@ -67,6 +71,10 @@ const (
 	ProviderOMP = "omp"
 	// ProviderOpenCode identifies OpenCode.
 	ProviderOpenCode = "opencode"
+	// ProviderHermes identifies Hermes.
+	ProviderHermes = "hermes"
+	// ProviderAntigravity identifies Antigravity.
+	ProviderAntigravity = "antigravity"
 )
 
 // Role identifies the publishing permissions of an authenticated device.

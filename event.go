@@ -21,16 +21,17 @@ var eventType = regexp.MustCompile(`^[a-z][a-z0-9_]*(\.[a-z][a-z0-9_]*)+$`)
 
 // Envelope is a stored event, including its server-assigned routing identity and sequence.
 type Envelope struct {
-	V         int             `json:"v"`
-	ID        string          `json:"id"`
-	Seq       int64           `json:"seq"`
-	AccountID string          `json:"account_id"`
-	SessionID string          `json:"session_id,omitempty"`
-	Type      string          `json:"type"`
-	Source    string          `json:"source"`
-	TS        time.Time       `json:"ts"`
-	Payload   json.RawMessage `json:"payload"`
-	Enc       string          `json:"enc,omitempty"`
+	V                int             `json:"v"`
+	ID               string          `json:"id"`
+	Seq              int64           `json:"seq"`
+	AccountID        string          `json:"account_id"`
+	SessionID        string          `json:"session_id,omitempty"`
+	Type             string          `json:"type"`
+	Source           string          `json:"source"`
+	DeliveryDeviceID string          `json:"delivery_device_id,omitempty"`
+	TS               time.Time       `json:"ts"`
+	Payload          json.RawMessage `json:"payload"`
+	Enc              string          `json:"enc,omitempty"`
 }
 
 // Event contains only caller-owned fields; routing identity comes from the token.
