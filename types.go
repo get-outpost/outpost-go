@@ -75,6 +75,8 @@ const (
 	ProviderHermes = "hermes"
 	// ProviderAntigravity identifies Antigravity.
 	ProviderAntigravity = "antigravity"
+	// ProviderRoutines identifies Routines.
+	ProviderRoutines = "routines"
 )
 
 // Role identifies the publishing permissions of an authenticated device.

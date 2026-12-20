@@ -17,9 +17,9 @@ go get github.com/get-outpost/outpost-go@v0.2.0
 
 Outpost owns the provider vocabulary. Canonical providers are `ProviderClaude`
 (`claude`), `ProviderCodex` (`codex`), `ProviderPi` (`pi`), `ProviderOMP`
-(`omp`), `ProviderOpenCode` (`opencode`), `ProviderHermes` (`hermes`), and
-`ProviderAntigravity` (`antigravity`). Adapters map their own names to these.
-Unknown providers pass through unchanged.
+(`omp`), `ProviderOpenCode` (`opencode`), `ProviderHermes` (`hermes`),
+`ProviderAntigravity` (`antigravity`), and `ProviderRoutines` (`routines`).
+Adapters map their own names to these. Unknown providers pass through unchanged.
 
 ## Publish and consume
 

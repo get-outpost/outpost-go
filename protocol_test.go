@@ -7,6 +7,25 @@ import (
 	"github.com/get-outpost/outpost-go"
 )
 
+func TestCanonicalProviders(t *testing.T) {
+	for _, tt := range []struct {
+		got, want string
+	}{
+		{outpost.ProviderClaude, "claude"},
+		{outpost.ProviderCodex, "codex"},
+		{outpost.ProviderPi, "pi"},
+		{outpost.ProviderOMP, "omp"},
+		{outpost.ProviderOpenCode, "opencode"},
+		{outpost.ProviderHermes, "hermes"},
+		{outpost.ProviderAntigravity, "antigravity"},
+		{outpost.ProviderRoutines, "routines"},
+	} {
+		if tt.got != tt.want {
+			t.Fatalf("provider constant = %q; want %q", tt.got, tt.want)
+		}
+	}
+}
+
 func TestProjectionPayloadsRemainLenient(t *testing.T) {
 	for _, kind := range []string{
 		outpost.SessionStarted, outpost.SessionUpdated, outpost.SessionEnded,
